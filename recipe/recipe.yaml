@@ -70,10 +70,10 @@ tests:
 about:
   summary: Usage Spec processor CLI
   description: |
-    Usage is a spec and CLI for defining CLI tools. Arguments, flags, environment
-    variables, and config files can all be defined in a Usage spec. It can be
-    thought of like OpenAPI (swagger) for CLIs. Use it to generate autocompletion
-    scripts, markdown documentation, man pages, and more.
+    Usage is a [specification](https://usage.jdx.dev/spec/) and [CLI](https://usage.jdx.dev/cli/)
+    for defining CLI tools. Arguments, flags, environment variables, and config files can all be
+    defined in a Usage spec. It can be thought of like OpenAPI (swagger) for CLIs. Use it to
+    generate autocompletion scripts, Markdown documentation, man pages, and more.
   license: MIT
   license_file:
     - LICENSE
